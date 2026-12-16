@@ -1,26 +1,41 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Moanis — Islamic mobile app" width="100%">
+  <img src="assets/banner.svg" alt="Moanis — Quran and daily worship app" width="100%">
 </p>
 
-# Moanis | مؤنس
+# Moanis
 
-مؤنس تطبيق إسلامي يوفّر قراءة القرآن بالرسم العثماني دون اتصال، إلى جانب الورد اليومي والتسبيح الإلكتروني وآية اليوم ومحتوى يومي للرحلة الإيمانية.
+Moanis is an Islamic app for Quran reading and daily worship. It provides the Quran in Uthmani script, daily Wird and Adhkar, and related content, with offline access to Quranic text, Tafsir, and Adhkar.
 
-## Features
+## Key features
 
-- قراءة القرآن الكريم دون اتصال بالإنترنت.
-- الورد اليومي والتسبيح الإلكتروني.
-- عرض آية اليوم ومحتوى يومي.
-- تجربة استخدام تركّز على البساطة والعمل دون اتصال.
+- Read the Holy Quran in Uthmani script.
+- Navigate between Quran pages and search for verses.
+- Jump to a verse or a saved bookmark.
+- Follow a daily Wird and Adhkar collection.
+- Use an electronic Tasbih to count Dhikr.
+- View a daily Quranic verse and a daily spiritual journey.
+- Customize Quran reading preferences.
+- Access Quranic text, Tafsir, and Adhkar offline.
+- Store bookmarks and preferences locally.
+- Share Quranic verses and Adhkar.
+- Choose light or dark reading mode.
 
-## Tech stack
+## Technologies
 
-- TODO: تفاصيل لغة التطوير والتخزين المحلي غير محددة.
+- Flutter and Dart
+- Provider
+- SQLite and sqflite
+- Hive
+- Clean Architecture
+- Google Fonts
+- QCF Quran Plus
+- Flutter Localizations
+- Share Plus
+- Wakelock Plus
 
-## Architecture notes
+## Architecture
 
-- أُعيد بناء الإصدار V2 لتحسين architecture وتنظيم الكود وتجربة التطبيق.
-- TODO: نمط المعمارية المستخدم غير محدد.
+The V2 rebuild focused on architecture, code organization, and the app experience. The project uses Clean Architecture and Provider. SQLite/sqflite and Hive support local app data and preferences.
 
 ## Get the app
 
@@ -29,9 +44,9 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots/screenshot-1.png" width="32%" alt="لقطة من تطبيق مؤنس">
-  <img src="assets/screenshots/screenshot-2.jpg" width="32%" alt="لقطة من تطبيق مؤنس">
-  <img src="assets/screenshots/screenshot-3.jpg" width="32%" alt="لقطة من تطبيق مؤنس">
+  <img src="assets/screenshots/screenshot-1.png" width="32%" alt="Moanis Quran screen">
+  <img src="assets/screenshots/screenshot-2.jpg" width="32%" alt="Moanis app screen">
+  <img src="assets/screenshots/screenshot-3.jpg" width="32%" alt="Moanis app screen">
 </p>
 
 The source code is private.

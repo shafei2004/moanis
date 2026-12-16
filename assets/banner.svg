@@ -1,9 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Moanis, Islamic mobile app">
-  <rect width="1200" height="320" rx="18" fill="#16313F"/>
-  <path d="M0 278H160V236H330V278H480V214H630V155H770V208H910V132H1030V72H1200" fill="none" stroke="#21495A" stroke-width="3"/>
-  <path d="M870 240V150C870 94 914 54 960 54C1006 54 1050 94 1050 150V240" fill="none" stroke="#1FA58A" stroke-width="6"/>
-  <path d="M898 240V154C898 114 925 86 960 86C995 86 1022 114 1022 154V240" fill="none" stroke="#2F6F8F" stroke-width="4"/>
-  <circle cx="960" cy="241" r="10" fill="#F2B134"/>
-  <text x="64" y="132" font-family="Georgia,'Times New Roman',serif" font-size="58" font-weight="700" fill="#EEF2F1">Moanis</text>
-  <text x="66" y="178" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" fill="#9FB8BF">Quran reading and daily worship, offline</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Moanis — Quran and daily worship app">
+  <style>
+    .eyebrow{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#62D6B7}
+    .title{font:700 58px Georgia,'Times New Roman',serif;fill:#EEF2F1}
+    .sub{font:400 21px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#C1D0D0}
+    .tech{font:600 15px 'Segoe UI','Helvetica Neue',Arial,sans-serif;fill:#9FB8BF}
+  </style>
+  <rect width="1200" height="320" rx="22" fill="#102733"/>
+  <rect x="1" y="1" width="1198" height="318" rx="21" fill="none" stroke="#294A57" stroke-width="2"/>
+  <rect x="72" y="53" width="60" height="4" rx="2" fill="#1FA58A"/>
+  <text class="eyebrow" x="72" y="91">Faith &amp; reading / 02 of 05</text>
+  <text class="title" x="72" y="157">Moanis</text>
+  <text class="sub" x="75" y="204">Quran reading, Wird and Adhkar — offline</text>
+  <text class="tech" x="75" y="265">Flutter / Provider / SQLite / Hive</text>
+  <rect x="748" y="34" width="396" height="252" rx="20" fill="#16313F" stroke="#315461" stroke-width="2"/>
+  <path d="M822 242V117C822 67 857 49 900 49C943 49 978 67 978 117V242" fill="none" stroke="#1FA58A" stroke-width="6"/>
+  <path d="M850 240V122C850 88 871 75 900 75C929 75 950 88 950 122V240" fill="none" stroke="#416675" stroke-width="3"/>
+  <path d="M867 127H934M867 151H934M867 175H934M867 199H934" stroke="#F2B134" stroke-width="3" stroke-linecap="round" opacity=".85"/>
+  <path d="M900 88V232" stroke="#416675" stroke-width="2"/>
 </svg>
